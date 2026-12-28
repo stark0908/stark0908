@@ -16,6 +16,7 @@ Clouds hide the ground from optical satellites, but radar sees through them. At 
 
 ### More research
 
+- **[GlacierHack 2025](https://github.com/stark0908/GlacierHack)** (1st place, team of three, IEEE GRSS): maps glaciers, debris and lakes from five-band satellite images. Built from only 25 labelled images, to run on two CPU cores in under a minute. [Write-up](https://mohitjaiswal.in/blog/glacierhack-journey/)
 - **[RGFS](https://github.com/stark0908/RGFS)** (first author, IEEE InGARSS 2025, [paper](https://arxiv.org/abs/2601.07335)): classifies satellite images from a few labelled examples. Raised 5-way 5-shot accuracy on unseen EuroSAT classes from 70.9% to 85.6%.
 - **[EuroSAT in 297 parameters](https://github.com/stark0908/eurosat-300-params)**: 96.19% test accuracy, beating a published 306-parameter model that scored 96.04%. [Write-up](https://mohitjaiswal.in/blog/eurosat-297-params/)
 
